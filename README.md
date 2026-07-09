@@ -141,3 +141,5 @@ Add optimistic UI updates and a proper toast/notification system for create/upda
 ## Where and how AI was used
 
 AI (Claude) was used to scaffold the Next.js Pages Router project structure, generate the Prisma schema and API route boilerplate, and help write the Tailwind styling for the card/form components. All generated code was reviewed and adjusted, in particular the server-side validation logic in `lib/validateNotice.js` and the Prisma `orderBy` approach used to guarantee Urgent notices sort above Normal notices at the database level.
+
+LINK -https://notice-board-kf3y.vercel.app/
